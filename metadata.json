@@ -1,0 +1,6 @@
+{
+  "name": "Career & Course Guidance System",
+  "description": "An AI-powered professional career counseling, roadmap generation, and course recommendation system for students after 10th and 12th.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

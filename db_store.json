@@ -1,0 +1,663 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "Career Admin",
+      "email": "admin@guidance.com",
+      "role": "admin"
+    },
+    {
+      "id": "student",
+      "name": "John Student",
+      "email": "student@guidance.com",
+      "role": "student",
+      "education": "12th",
+      "stream": "Science",
+      "interests": [
+        "Coding",
+        "Mathematics"
+      ],
+      "skills": [
+        "Python",
+        "Problem Solving"
+      ]
+    }
+  ],
+  "passwords": {
+    "admin": "e88c519951de2f41be10cdf3e9ba6abb65b7d8b29f06216ed0f4cbb57880e4e70babb58a8b2639c1c18099236aacf96d5b91fc6fdbc2e45ba9a1d3b35b0754b1",
+    "student": "84702b2ce86081b48fe2aa0da56e68bb02bae625c8b65c9294f88f4a9283d9cc9a59785d3462b84130203ddf80396e60094c98a59a3857260d9d12e93b974ada"
+  },
+  "careers": [
+    {
+      "id": "post10_science",
+      "title": "Science Stream Pathway (Post 10th Focus)",
+      "stream": "Science",
+      "category": "Engineering",
+      "description": "Perfect path for students who love logical inquiry, numbers, and physical sciences. This path prepares you for highly technical domains such as AI Engineering, Quantum Computing, Surgical Medicine, and Biotech research.",
+      "requiredSkills": [
+        "Mathematics",
+        "Logical Inquiry",
+        "Hypothesis Testing",
+        "Scientific Rigor",
+        "Problem Solving"
+      ],
+      "averageSalary": "₹12L - 30L / yr",
+      "futureDemand": "Very High",
+      "requiredEducation": "11th & 12th Science Stream (PCM / PCB), followed by BTech / MBBS / BSc study",
+      "difficulty": "Advanced",
+      "growthIndex": 98,
+      "roadmapSteps": [
+        "Securing standard 10th Class Board Examination completion criteria",
+        "Opt for PCM (Non-Medical) or PCB (Medical) stream in 11th & 12th grade",
+        "Focus heavily on systemic foundations of Algebra, Mechanics, and Molecular chemistry",
+        "Prepare for rigorous entrance exams like JEE (Engineering) or NEET (Medical)",
+        "Secure high-percentile admission in premier universities (IIT, AIIMS, BITS, etc.)",
+        "Undergo extensive clinical/technical internships to graduate as an elite professional"
+      ],
+      "jobOpportunities": [
+        "Software Architect",
+        "AI Research Specialist",
+        "Lead Surgeon",
+        "Biotech Systems Director"
+      ],
+      "certifications": [
+        "JEE/NEET High Ranker Cert",
+        "State Science Olympiad Recognition"
+      ],
+      "colleges": [
+        "IIT Bombay",
+        "AIIMS New Delhi",
+        "BITS Pilani",
+        "IISC Bangalore"
+      ]
+    },
+    {
+      "id": "post10_commerce",
+      "title": "Commerce Stream Pathway (Post 10th Focus)",
+      "stream": "Commerce",
+      "category": "Finance",
+      "description": "Highly matches students interested in corporate trade, auditing registers, economic frameworks, and startup management. This pathway drives towards Chartered Accountancy, Investment Banking, and FinTech.",
+      "requiredSkills": [
+        "Quantitative Reasoning",
+        "Double-entry Logic",
+        "Accountancy",
+        "Analytical Auditing",
+        "Economics"
+      ],
+      "averageSalary": "₹10L - 24L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "11th & 12th Commerce with Applied Math, followed by BCom Hons / CA / BBA",
+      "difficulty": "Intermediate",
+      "growthIndex": 92,
+      "roadmapSteps": [
+        "Securing standard 10th Class Board Examination completion criteria",
+        "Choose Commerce Stream with core Math/Accountancy in 11th & 12th grade",
+        "Build immaculate foundations in microeconomics, taxation principles, and commercial laws",
+        "Register with the Institute of Chartered Accountants (ICAI) or pursue corporate law tests",
+        "Complete a rigorous Bachelor's (BCom Honours) or BBA in leading finance academies",
+        "Qualify professional credentials to serve as Chief Financial Advisors or Investment Leads"
+      ],
+      "jobOpportunities": [
+        "Chartered Accountant (CA)",
+        "Financial Analyst",
+        "Investment Portfolio Manager",
+        "CFO Advisor"
+      ],
+      "certifications": [
+        "ICAI Chartered Certificate",
+        "CFA Level 1 Candidate Badge"
+      ],
+      "colleges": [
+        "SRCC Delhi",
+        "LSU Commerce",
+        "St. Xavier's College",
+        "IIM Ahmedabad"
+      ]
+    },
+    {
+      "id": "post10_arts",
+      "title": "Arts & Humanities Pathway (Post 10th Focus)",
+      "stream": "Arts",
+      "category": "Creative Arts",
+      "description": "Designed for individuals who express strong creative aesthetics, human psychological understanding, language arts, and public policy interest. This guides you towards Civil Services (UPSC), Legal advocacy, or UI/UX Design.",
+      "requiredSkills": [
+        "Empathetic UI Design",
+        "Qualitative Analysis",
+        "Critical Reading",
+        "Civic Policy Understanding",
+        "Essay Writing"
+      ],
+      "averageSalary": "₹8L - 18L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "11th & 12th Arts Stream, followed by BA Psychology / BA LLB / BDes",
+      "difficulty": "Intermediate",
+      "growthIndex": 89,
+      "roadmapSteps": [
+        "Securing standard 10th Class Board Examination completion criteria",
+        "Choose Humanities / Arts Stream with subjects like Psychology & Sociology",
+        "Develop exemplary written presentation skills and deep reading habits for public essays",
+        "Apply for CLAT (Law) or NID/NIFT (Design) or secure top psychology undergrad seats",
+        "Participate actively in client internship roles or legislative general studies programs",
+        "Attain licenses from Bar Counsel / RCI or clear UPSC selection to assume administrative authority"
+      ],
+      "jobOpportunities": [
+        "UI/UX Consultant",
+        "Licensed Counselor",
+        "Public relations Chief",
+        "Civil Services Magistrate"
+      ],
+      "certifications": [
+        "RCI Counselor License",
+        "Bar Council of India Enrollment"
+      ],
+      "colleges": [
+        "National Institute of Design (NID)",
+        "National Law School (NLSIU)",
+        "Lady Shri Ram College",
+        "JNU"
+      ]
+    },
+    {
+      "id": "sci_pcm_ai",
+      "title": "Software Architect & AI Specialist (PCM/PCMB)",
+      "stream": "Science",
+      "category": "Modern Tech",
+      "description": "Apply complex data structures, neural networks, and cloud infrastructure to architect state-of-the-art AI systems and enterprise SaaS. This elite career track features geometric growth parameters tracking global software spending.",
+      "requiredSkills": [
+        "Python Programming",
+        "Linear Algebra",
+        "Data Structures",
+        "Cloud Hosting (AWS)",
+        "SQL"
+      ],
+      "averageSalary": "₹12L - 28L / yr",
+      "futureDemand": "Very High",
+      "requiredEducation": "BTech / BE Computer Science or BCA with Cloud Specialization",
+      "difficulty": "Advanced",
+      "growthIndex": 98,
+      "roadmapSteps": [
+        "Excel in 12th PCM / PCMB Boards and prepare extensively for JEE Main/BITSAT",
+        "Secure Computer Science BTech admissions in top engineering academies",
+        "Build a pristine personal portfolio on GitHub hosting real full-stack deployments",
+        "Complete cloud engineering certifications (AWS Developer Associate or GCP Architect)",
+        "Secure high-percentile SDE internships, leading to lead developer positions"
+      ],
+      "jobOpportunities": [
+        "AI/ML Solutions Lead",
+        "Backend Systems Engineer",
+        "DevOps Cloud Architect",
+        "Fullstack Systems Builder"
+      ],
+      "certifications": [
+        "AWS Certified Developer Associate",
+        "TensorFlow Certified Developer"
+      ],
+      "colleges": [
+        "IIT Bombay",
+        "BITS Pilani",
+        "NIT Trichy",
+        "Stanford University"
+      ]
+    },
+    {
+      "id": "sci_pcb_medical",
+      "title": "Clinical Medical Specialist & Surgeon (PCB/PCMB)",
+      "stream": "Science",
+      "category": "Healthcare",
+      "description": "Diagnose human organic pathology, perform clinical surgical interventions, and oversee advanced critical therapeutic guidelines. Medicine represents an evergreen, deeply prestigious, and resilient career choice.",
+      "requiredSkills": [
+        "Organic Pathology",
+        "Surgical Hand-Eye Coordination",
+        "Clinical Diagnostics",
+        "Empathy",
+        "Resilience"
+      ],
+      "averageSalary": "₹15L - 45L / yr",
+      "futureDemand": "Very High",
+      "requiredEducation": "MBBS Undergraduate Program followed by MD/MS Specialization",
+      "difficulty": "Advanced",
+      "growthIndex": 97,
+      "roadmapSteps": [
+        "Ace 12th PCB boards and prepare intensely for NEET-UG examination",
+        "Secure high national rank to confirm clinical admissions at premier government medical setups",
+        "Complete 5.5 years MBBS modules including hands-on clinical physical rotatory internships",
+        "Succeed in PG exams to specialize in Cardiology, Neurosurgery, or Pediatrics and complete residency",
+        "Gain official council licenses to consult or launch private clinical diagnostic centers"
+      ],
+      "jobOpportunities": [
+        "Senior Consultant Physician",
+        "Cardiothoracic Surgeon",
+        "Pediatrician",
+        "Clinical Health Director"
+      ],
+      "certifications": [
+        "Medical Council of India Registration",
+        "Board Certified Specialist Designation"
+      ],
+      "colleges": [
+        "AIIMS New Delhi",
+        "Christian Medical College (CMC) Vellore",
+        "JIPMER Pondicherry"
+      ]
+    },
+    {
+      "id": "sci_pcm_aviation",
+      "title": "Commercial Pilot & Aviation Specialist (PCM)",
+      "stream": "Science",
+      "category": "Engineering",
+      "description": "Fly modern jet fleets, navigate trans-continental flight paths, and coordinate heavy aviation operations. Requires specialized physical and spatial skills accompanied by rigorous meteorological knowledge.",
+      "requiredSkills": [
+        "Aircraft Navigation",
+        "Meteorological Analysis",
+        "Spatial Intelligence",
+        "Stamina",
+        "DGCA Regulations"
+      ],
+      "averageSalary": "₹18L - 36L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "Flight Academy CPL Program & DGCA Ground Schooling",
+      "difficulty": "Advanced",
+      "growthIndex": 94,
+      "roadmapSteps": [
+        "Acquire strong scores in 12th PCM (Math and Physics are legally mandatory)",
+        "Secure DGCA Class 2 and Class 1 medical fitness selection clearances",
+        "Pass DGCA Navigation, Meteorology, and Air Regulations theory papers in Ground school",
+        "Complete 200 hours flight instructional logs including single & multi-engine ratings",
+        "Complete Airbus/Boeing Type Ratings & successfully apply to commercial airlines"
+      ],
+      "jobOpportunities": [
+        "Airline First Officer",
+        "Pilot Captain",
+        "Aviation Technical Consultant",
+        "DGCA Safety Officer"
+      ],
+      "certifications": [
+        "DGCA Commercial Pilot License (CPL)",
+        "Instrument Rating (IR) Badge"
+      ],
+      "colleges": [
+        "Indira Gandhi Rashtriya Uran Akademi (IGRUA)",
+        "National Flying Training Institute (NFTI)",
+        "CAE Oxford Aviation"
+      ]
+    },
+    {
+      "id": "sci_pcb_biotech",
+      "title": "Biotechnology & Geneticist Expert (PCB/PCMB)",
+      "stream": "Science",
+      "category": "Healthcare",
+      "description": "Consult in genetic therapies, mRNA vaccine discovery, food bio-fortification, and CRISPR gene splicing. High demand in active global pharmaceuticals and bio-industrial manufacturing sectors.",
+      "requiredSkills": [
+        "CRISPR Modelling",
+        "Molecular Pathology",
+        "Quantitative Research",
+        "Lab Diagnostics",
+        "Statistical R"
+      ],
+      "averageSalary": "₹6L - 15L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "BTech Biotechnology or BSc Genetics / Microbiology",
+      "difficulty": "Advanced",
+      "growthIndex": 91,
+      "roadmapSteps": [
+        "Secure 12th PCB/PCMB with high ranks, register for national CUET or institute entrances",
+        "Enroll in double-major Biotechnology sciences in first-tier universities",
+        "Gain extensive physical lab internships mastering gene sequence modeling and lab safety",
+        "Pursue post-graduate MSc / PhD research papers focusing on longevity or immunology",
+        "Apply to research research groups or diagnostic pharma companies (Biocon, Pfizer, Serum Institute)"
+      ],
+      "jobOpportunities": [
+        "Genetic Engineer",
+        "Pharma Formulation Analyst",
+        "Clinical Drug Discovery Lead",
+        "Immunologist Researcher"
+      ],
+      "certifications": [
+        "Certified Bio-Safety Inspector License",
+        "Lab Chemist Affiliation"
+      ],
+      "colleges": [
+        "IIT Madras",
+        "Jawaharlal Nehru University",
+        "Biocon Academy",
+        "University of Cambridge"
+      ]
+    },
+    {
+      "id": "comm_ca",
+      "title": "Chartered Accountant (CA - Financial Auditor)",
+      "stream": "Commerce",
+      "category": "Finance",
+      "description": "Evaluate corporate taxes, manage statutory audit compliance, structure company mergers, and establish micro-economic balance sheet control. This prestigious path holds immense legal authority.",
+      "requiredSkills": [
+        "Corporate Auditing",
+        "Double-Entry Bookkeeping",
+        "Direct & Indirect Taxes",
+        "Excel Financials",
+        "Company Law"
+      ],
+      "averageSalary": "₹10L - 25L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "ICAI Professional CA Credentials with Articleship Training",
+      "difficulty": "Advanced",
+      "growthIndex": 93,
+      "roadmapSteps": [
+        "Pass 12th Commerce boards and register for ICAI Foundation Exam",
+        "Pass CA Intermediate Exam chapters covering Advanced Accounts and Corporate Costing",
+        "Register and complete 3 full years of mandatory Articleship under a practicing CA",
+        "Excel in CA Final Papers focusing on International Taxation and Strategic Audit",
+        "Attain official ICAI fellowship and start a private corporate consulting practice"
+      ],
+      "jobOpportunities": [
+        "Statutory Auditor",
+        "Tax Litigation Specialist",
+        "Investment Compliance VP",
+        "M&A Corporate Advisor"
+      ],
+      "certifications": [
+        "Chartered Accountant (ICAI License)",
+        "DISA (Diploma in System Audit)"
+      ],
+      "colleges": [
+        "The Institute of Chartered Accountants of India (ICAI)",
+        "SRCC Delhi",
+        "FMS Delhi"
+      ]
+    },
+    {
+      "id": "comm_invest_bank",
+      "title": "Investment Banker & Private Equity Lead",
+      "stream": "Commerce",
+      "category": "Finance",
+      "description": "Structure giant mergers, manage Initial Public Offerings (IPOs) on public index markets, and evaluate capitalization models to boost institutional yield. Highly competitive with elite compensation packages.",
+      "requiredSkills": [
+        "DCF Financial Modelling",
+        "Corporate Valuation",
+        "Capital Structuring",
+        "Negotiation",
+        "Pitch Drafting"
+      ],
+      "averageSalary": "₹14L - 40L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "Bachelor's inside Finance/BCom followed by IIM MBA or CFA Charter",
+      "difficulty": "Advanced",
+      "growthIndex": 96,
+      "roadmapSteps": [
+        "Acquire high percentages in 12th Commerce and enroll in high-reputation undergraduate courses",
+        "Gain deep command of balance sheets and global market indexes",
+        "Prepare for CAT examination to secure admission inside tier-1 MBA Finance programs",
+        "Register and pass CFA level 1 and 2 exams during university semesters",
+        "Gain summer internship slots inside global investment houses (Goldman Sachs, JP Morgan)"
+      ],
+      "jobOpportunities": [
+        "M&A Analyst Associate",
+        "Venture Capital Dealmaker",
+        "Equity Research Consultant",
+        "Sovereign Fund Advisor"
+      ],
+      "certifications": [
+        "CFA (Chartered Financial Analyst)",
+        "FRM (Financial Risk Manager)"
+      ],
+      "colleges": [
+        "IIM Ahmedabad",
+        "LSE London",
+        "SRCC Delhi",
+        "Wharton Business School"
+      ]
+    },
+    {
+      "id": "comm_analytics",
+      "title": "Business Analyst & FinTech Consultant",
+      "stream": "Commerce",
+      "category": "Business",
+      "description": "Translate commercial performance telemetry, user flows, and enterprise ledgers into actionable visualization maps inside Tableau, PowerBI, and SQL databases. Serves as the prime strategic bridge.",
+      "requiredSkills": [
+        "SQL Database Queries",
+        "PowerBI & Tableau",
+        "Corporate Strategy",
+        "Product Diagnostics",
+        "A/B Testing"
+      ],
+      "averageSalary": "₹7L - 16L / yr",
+      "futureDemand": "Very High",
+      "requiredEducation": "BBA / BMS in Analytics, or BCom with Data Science Certifications",
+      "difficulty": "Intermediate",
+      "growthIndex": 95,
+      "roadmapSteps": [
+        "Pass 12th Commerce with Applied Math or Computer Application options",
+        "Acquire Bachelor's in Business Administration (BBA) with statistics components",
+        "Master industry-standard analytical databases (SQL, Excel macros, Tableau)",
+        "Build mock business diagnostic dashboards addressing supply chain or sales drops",
+        "Complete corporate product management internships to enter active SaaS teams"
+      ],
+      "jobOpportunities": [
+        "Business Intelligence Consultant",
+        "Product Analyst Lead",
+        "Strategic Operations Lead",
+        "SaaS Growth Director"
+      ],
+      "certifications": [
+        "Google Advanced Data Analytics Certificate",
+        "Tableau Certified Desktop Specialist"
+      ],
+      "colleges": [
+        "Symbiosis Pune",
+        "Narsee Monjee (NMIMS) Mumbai",
+        "Shaheed Sukhdev College of Business Studies"
+      ]
+    },
+    {
+      "id": "arts_upsc",
+      "title": "Civil Servant & Geopolitical Diplomat (UPSC)",
+      "stream": "Arts",
+      "category": "Public Service",
+      "description": "Hold supreme administrative authority over entire municipal districts, lead law enforcement registries, or formulate active sovereign policies. Deeply respected public pathway.",
+      "requiredSkills": [
+        "General Studies",
+        "Geopolitics & History",
+        "Public Essay Drafting",
+        "Crisis Control",
+        "Administrative Law"
+      ],
+      "averageSalary": "₹8L - 15L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "Undergraduate degree in any major followed by CLAT or Civil Exams",
+      "difficulty": "Advanced",
+      "growthIndex": 91,
+      "roadmapSteps": [
+        "Select Arts / Humanities stream for 12th boards to build severe history and political bases",
+        "Pursue solid BA graduation in Geography, Political Science, or Public Administration",
+        "Engage in structured 2-year preparation for the UPSC Civil Services Examination",
+        "Build exemplary test mock answer metrics for written Mains papers",
+        "Clear final UPSC public board interview panels to secure IAS/IFS/IPS rank cadres"
+      ],
+      "jobOpportunities": [
+        "District Administrative Magistrate",
+        "Ministry Under Secretary",
+        "Foreign Diplomat Officer",
+        "Assistant Commissioner"
+      ],
+      "certifications": [
+        "Union Public Service Commission Selection Rank Cadre"
+      ],
+      "colleges": [
+        "Delhi University (DU)",
+        "Jawaharlal Nehru University (JNU)",
+        "LSR College"
+      ]
+    },
+    {
+      "id": "arts_law",
+      "title": "Corporate Advocate & Legal Counsel",
+      "stream": "Arts",
+      "category": "Public Service",
+      "description": "Advise giant organizations on contractual disputes, intellectual properties, international trade rules, and compliance frameworks. Great intellectual authority with prestigious global compensation.",
+      "requiredSkills": [
+        "Contractual Legislation",
+        "Litigation Drafting",
+        "Case Precedents",
+        "Oral Advocacy",
+        "Critical Analytical Logic"
+      ],
+      "averageSalary": "₹8L - 22L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "Integrated 5-Year BA-LLB Program at top National Law Schools",
+      "difficulty": "Advanced",
+      "growthIndex": 93,
+      "roadmapSteps": [
+        "Crack the national CLAT (Common Law Admission Test) with supreme percentile right after 12th",
+        "Enroll in BA LLB Integrated honors program across Tier-1 Law Universities",
+        "Complete active court and corporate law firm physical training internships during semesters",
+        "Aping prestigious moot-court legal presentation trials to maximize standing",
+        "Succeed in the All India Bar Exam (AIBE) to enroll as licensed practicing corporate advocate"
+      ],
+      "jobOpportunities": [
+        "Mergers & Acquisitions Associate",
+        "IP Legal Director",
+        "Public Prosecutor Advocate",
+        "Judicial Magistrate Officer"
+      ],
+      "certifications": [
+        "Bar Council of India License to Practice",
+        "AIBE Selection Certification"
+      ],
+      "colleges": [
+        "National Law School of India (NLSIU) Bangalore",
+        "NALSAR Hyderabad",
+        "NLU Delhi"
+      ]
+    },
+    {
+      "id": "arts_psychology",
+      "title": "Clinical Psychologist & Counselor",
+      "stream": "Arts",
+      "category": "Healthcare",
+      "description": "Run advanced behavioral diagnostic counseling, help clients evaluate trauma, design corporate mental-health models, and lead therapeutic clinics. High expansion matching post-pandemic corporate welfare metrics.",
+      "requiredSkills": [
+        "Behavioral Psychotherapy",
+        "Active Listening",
+        "Clinical Evaluation",
+        "Trauma Counseling",
+        "Interpersonal Communication"
+      ],
+      "averageSalary": "₹5L - 12L / yr",
+      "futureDemand": "Very High",
+      "requiredEducation": "BA/BSc Psychology, followed by MA (Clinical) and MPhil licensed study",
+      "difficulty": "Intermediate",
+      "growthIndex": 90,
+      "roadmapSteps": [
+        "Complete 12th Arts with Psychology elective and enroll in major degree programs",
+        "Secure BA / BSc Honors Psychology from standard high-percentile universities",
+        "Pass university entrances to secure MA or MSc in Clinical / Applied Psychology",
+        "Secure a Rehabilitation Council of India (RCI) recognized MPhil in Clinical Psychology",
+        "Undergo extensive hospital residencies before launching private consultancies or corporate counseling units"
+      ],
+      "jobOpportunities": [
+        "Licensed Clinical Psychologist",
+        "Corporate Wellness Consultant",
+        "Therapeutic Advisor",
+        "School Counselor Director"
+      ],
+      "certifications": [
+        "Rehabilitation Council of India (RCI) License",
+        "Cognitive Behavioral Therapy (CBT) Practitioner Certificate"
+      ],
+      "colleges": [
+        "TISS Mumbai",
+        "Christ University Bangalore",
+        "Lady Shri Ram College Delhi"
+      ]
+    },
+    {
+      "id": "dip_industrial_automation",
+      "title": "Industrial Automation & Site Robotics Engineer",
+      "stream": "Diploma",
+      "category": "Engineering",
+      "description": "Install, program, and maintain modern automated production lines, IoT robotics, PLC panels, and mechanical grids inside corporate manufacturing conglomerates. Immediate high-density technical placement.",
+      "requiredSkills": [
+        "PLC & SCADA Programming",
+        "Robotics Calibration",
+        "AutoCAD Blueprints",
+        "HVAC Grids",
+        "Circuit Diagnostics"
+      ],
+      "averageSalary": "₹4L - 9L / yr",
+      "futureDemand": "High",
+      "requiredEducation": "State Polytechnic Engineering Diploma or Lateral BTech (LEET)",
+      "difficulty": "Intermediate",
+      "growthIndex": 88,
+      "roadmapSteps": [
+        "Complete State Polytechnic Engineering Diploma with Mechanical or Electrical focus",
+        "Gain specialized physical training in PLC/SCADA automated equipment networks",
+        "Pass boiler or electrical licensing exams or enter BTech via lateral entry exams (LEET)",
+        "Secure site associate placements managing advanced robotic assembly cells",
+        "Scale to lead automation inspector or chief site operations planner"
+      ],
+      "jobOpportunities": [
+        "Junior site Automation Architect",
+        "SCADA Network Specialist",
+        "Robotic Calibration Lead",
+        "Chief Boiler Operator"
+      ],
+      "certifications": [
+        "State Grid Electrical License",
+        "Advanced CAD Drafting Specialist"
+      ],
+      "colleges": [
+        "Government Polytechnic Chapters",
+        "National Power Training Institute",
+        "LEET Lateral Colleges"
+      ]
+    }
+  ],
+  "assessments": {
+    "student": [
+      {
+        "id": "assess_init",
+        "timestamp": "2026-05-25T15:31:35.007Z",
+        "userInput": {
+          "education": "12th",
+          "stream": "Science",
+          "marks": "85",
+          "favoriteSubjects": [
+            "Mathematics",
+            "Physics"
+          ],
+          "interests": [
+            "Coding",
+            "Logic Puzzles"
+          ],
+          "skills": [
+            "Python",
+            "Analytical Reasoning"
+          ],
+          "hobbies": [
+            "Cyber Forums",
+            "Gaming"
+          ],
+          "careerGoals": [
+            "Become an AI Architect"
+          ],
+          "workStyle": "Remote",
+          "jobPreference": "Private",
+          "salaryExpectation": "Very High"
+        },
+        "recommendedCareers": [
+          {
+            "careerId": "sci_pcm_ai",
+            "matchPercentage": 92,
+            "reason": "Your alignment with Coding, Python, and remote working makes you a superb Software Engineer match."
+          },
+          {
+            "careerId": "sci_pcm_aviation",
+            "matchPercentage": 88,
+            "reason": "Mathematics favorites paired with analytical reasoning sets you perfectly for High Demand Data Science disciplines."
+          }
+        ],
+        "aiCounselorComment": "Excellent core strengths. You have a profound natural aptitude for abstract reasoning. Software or Data disciplines will suit you immensely."
+      }
+    ]
+  },
+  "contacts": []
+}
